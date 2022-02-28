@@ -1,3 +1,3 @@
-2/28/2022
-OSS Blogpost #1
+### 2/28/2022
+#### OSS Blogpost #1
 My progress the previous week consists of only working with my team on the project proposal and ironing out some milestones and the scope of our project (SDE - Sensibile Desktop Environment). However, since last week was a short week (both due to having Monday off and Friday being remote)m there was not much else we did. This week, however, we plan on following the schedule we outlined in our proposal, though we will have to expedite the process a bit since we misunderstood and thought this was week 1. We planned a meeting on Wednesday to set up or development environment using Arch Linux. Aside from that I believe the team leader will give us material to look over in preparation for actual coding.
