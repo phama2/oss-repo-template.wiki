@@ -1,3 +1,3 @@
 ### 3/14/2022
 OSS Blogpost #4 \
-This week my team and I have successfully set up or development environment and are ready to start actually coding. Though we are behind schedule a bit, the path going forward in the upcoming weeks is clear to us. Also, I have been looking at some resources that my project lead has sent us (https://dwm.suckless.org/). With last week being spring break, not much progress was made overall.
+This week my team and I have successfully set up or development environment and are ready to start actually coding. Though we are behind schedule a bit, the path going forward in the upcoming weeks is clear to us. However, I did have some problems installing Arch Linux on a VM which I am looking into (mainly it always takes a long time ~2 mins when starting up the VM.) Also, I have been looking at some resources that my project lead has sent us (https://dwm.suckless.org/). With last week being spring break, not much progress was made overall.
