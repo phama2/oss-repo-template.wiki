@@ -1,0 +1,3 @@
+### 3/14/2022
+OSS Blogpost #4 \
+This week my team and I have successfully set up or development environment and are ready to start actually coding. Though we are behind schedule a bit, the path going forward in the upcoming weeks is clear to us. Also, I have been looking at some resources that my project lead has sent us (https://dwm.suckless.org/). With last week being spring break, not much progress was made overall.
