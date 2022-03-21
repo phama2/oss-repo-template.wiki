@@ -1,0 +1,1 @@
+This week, we mainly worked on the Interim report and began to collect and organize our thoughts on what we want the scope of the project to be. We prepared all of computers for development with the installation of Arch Linux and a sample desktop environment. We also began to research details on other Linux desktop environments.
